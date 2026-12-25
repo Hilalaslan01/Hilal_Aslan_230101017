@@ -3,12 +3,20 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   modules: ['@pinia/nuxt'],
+  css: ['~/assets/css/main.css'],
+  runtimeConfig: {
+    public: {
+      apiBase: 'http://localhost:3001'
+    }
+  },
   typescript: {
     strict: true
   },
   routeRules: {
     '/': { prerender: true },
-    '/products/**': { ssr: true },
-    '/account/**': { ssr: false }
+    '/urun/**': { ssr: true },
+    '/kategori/**': { ssr: true },
+    '/giris-yap': { ssr: false },
+    '/kayit-ol': { ssr: false }
   }
 })

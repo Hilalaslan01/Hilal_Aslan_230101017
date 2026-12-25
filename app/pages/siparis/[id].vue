@@ -1,0 +1,1 @@
+<template><section class="section"><h1>Sipariş Detayı</h1><p>Sipariş No: {{ $route.params.id }}</p><p>Tarih: 10.12.2026 · Ödeme: Kredi Kartı - 3 Taksit</p><p>Teslimat/Fatura Adresi: İstanbul</p><p>Ürünler: Premium Rami Viskon Şal ×2</p><p>Özet: 1500 TL</p></section></template>

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "campaign-kargo",
+    "title": "₺1500 ve Üzeri Alışverişlerde Kargo Ücretsiz",
+    "slug": "kargo-ucretsiz",
+    "description": "1500 TL ve üzeri alışverişlerde kargo ücretsizdir."
+  },
+  {
+    "id": "campaign-adet",
+    "title": "3 Adette %10, 5 Adette %15 İndirim",
+    "slug": "adet-indirimi",
+    "description": "3 adet ürün alımında %10, 5 adet ürün alımında %15 indirim."
+  },
+  {
+    "id": "campaign-surpriz",
+    "title": "Sana Özel Sürpriz!",
+    "slug": "sana-ozel-surpriz",
+    "description": "Sana özel kampanya sürprizleri."
+  }
+]

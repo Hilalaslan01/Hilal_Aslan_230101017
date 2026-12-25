@@ -1,0 +1,110 @@
+[
+  {
+    "id": "cat-yeni",
+    "name": "Yeni",
+    "slug": "yeni",
+    "description": "Yeni ürünler"
+  },
+  {
+    "id": "cat-sal",
+    "name": "Şal",
+    "slug": "sal",
+    "description": "Şal koleksiyonu"
+  },
+  {
+    "id": "cat-esarp",
+    "name": "Eşarp",
+    "slug": "esarp",
+    "description": "Eşarp koleksiyonu"
+  },
+  {
+    "id": "cat-aksesuar",
+    "name": "Aksesuar",
+    "slug": "aksesuar",
+    "description": "Aksesuar koleksiyonu"
+  },
+  {
+    "id": "cat-giyim",
+    "name": "Giyim",
+    "slug": "giyim",
+    "description": "Giyim koleksiyonu"
+  },
+  {
+    "id": "cat-koleksiyonlar",
+    "name": "Koleksiyonlar",
+    "slug": "koleksiyonlar",
+    "description": "Özel koleksiyonlar"
+  },
+  {
+    "id": "cat-outlet",
+    "name": "Outlet",
+    "slug": "outlet",
+    "description": "Outlet ürünleri"
+  },
+  {
+    "id": "cat-duz-sallar",
+    "name": "Düz Şallar",
+    "slug": "duz-sallar",
+    "parentSlug": "sal"
+  },
+  {
+    "id": "cat-desenli-sallar",
+    "name": "Desenli Şallar",
+    "slug": "desenli-sallar",
+    "parentSlug": "sal"
+  },
+  {
+    "id": "cat-ozel-gun-sal",
+    "name": "Özel Gün Şal",
+    "slug": "ozel-gun-sal",
+    "parentSlug": "sal"
+  },
+  {
+    "id": "cat-duz-esarp",
+    "name": "Düz Eşarp",
+    "slug": "duz-esarp",
+    "parentSlug": "esarp"
+  },
+  {
+    "id": "cat-desenli-esarp",
+    "name": "Desenli Eşarp",
+    "slug": "desenli-esarp",
+    "parentSlug": "esarp"
+  },
+  {
+    "id": "cat-bandana",
+    "name": "Bandana",
+    "slug": "bandana",
+    "parentSlug": "aksesuar"
+  },
+  {
+    "id": "cat-bone",
+    "name": "Bone",
+    "slug": "bone",
+    "parentSlug": "aksesuar"
+  },
+  {
+    "id": "cat-ic-tulbent-topuz-tokasi",
+    "name": "İç Tülbent & Topuz Tokası",
+    "slug": "ic-tulbent-topuz-tokasi",
+    "parentSlug": "aksesuar"
+  },
+  {
+    "id": "cat-igne-miknatis",
+    "name": "İğne & Mıknatıs",
+    "slug": "igne-miknatis",
+    "parentSlug": "aksesuar"
+  },
+  {
+    "id": "cat-sifir-kol-bambu-body",
+    "name": "Sıfır Kol Bambu Body",
+    "slug": "sifir-kol-bambu-body",
+    "parentSlug": "giyim"
+  },
+  {
+    "id": "cat-uzun-kol-bambu-body",
+    "name": "Uzun Kol Bambu Body",
+    "slug": "uzun-kol-bambu-body",
+    "parentSlug": "giyim"
+  }
+]

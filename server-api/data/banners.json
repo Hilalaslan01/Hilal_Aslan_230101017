@@ -1,0 +1,38 @@
+[
+  {
+    "id": "banner-premium-rami",
+    "title": "PREMIUM RAMİ VİSKON ŞAL KOLEKSİYONU",
+    "subtitle": "Koleksiyonu Keşfet",
+    "slug": "premium-rami-viskon-sal-koleksiyonu",
+    "image": "/images/products/premium-rami-viskon-sal-siyah.jpg",
+    "link": "/products?brand=premium-rami-viskon"
+  },
+  {
+    "id": "banner-app",
+    "title": "FRESH SCARFS APP'E ÖZEL 3 ADETTE %10, 5 ADETTE %15 İNDİRİM",
+    "slug": "app-indirim",
+    "image": "/images/products/premium-rami-viskon-sal-siyah.jpg",
+    "link": "/campaigns/adet-indirimi"
+  },
+  {
+    "id": "banner-rami-essential",
+    "title": "RAMI ESSENTIALS - New prints, same signature texture.",
+    "slug": "rami-essentials",
+    "image": "/images/products/shadow-dye-desen-rami-sal-siyah.jpg",
+    "link": "/products?brand=rami-essentials"
+  },
+  {
+    "id": "banner-freshstyle",
+    "title": "#freshstyle",
+    "slug": "freshstyle",
+    "image": "/images/products/ince-pamuk-vual-sal-bal-kopugu.jpg",
+    "link": "/products"
+  },
+  {
+    "id": "banner-outlet",
+    "title": "OUTLET",
+    "slug": "outlet",
+    "image": "/images/products/penye-sal-koyu-gri.jpg",
+    "link": "/products?category=outlet"
+  }
+]

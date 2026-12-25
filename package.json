@@ -3,8 +3,10 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "api": "node server-api/index.js",
     "build": "nuxt build",
-    "dev": "nuxt dev",
+    "dev": "concurrently --kill-others-on-fail --names api,nuxt \"npm run api\" \"nuxt dev\"",
+    "download-images": "node scripts/download-images.js",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
@@ -20,6 +22,7 @@
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.6"
+    "@types/express": "^5.0.6",
+    "concurrently": "^10.1.0"
   }
 }

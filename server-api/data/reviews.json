@@ -1,0 +1,5 @@
+[
+  { "id": "rev-1", "productId": "p-premium-1", "date": "2026-12-01", "rating": 5, "text": "Dokusu çok güzel ve kullanışlı.", "likes": 12 },
+  { "id": "rev-2", "productId": "p-premium-1", "date": "2026-11-20", "rating": 4, "text": "Rengi görüntüdeki gibi, hızlı geldi.", "likes": 8 },
+  { "id": "rev-3", "productId": "p-essential-1", "date": "2026-12-03", "rating": 5, "text": "Kalitesi beklediğimden iyi.", "likes": 10 }
+]

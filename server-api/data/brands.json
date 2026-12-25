@@ -1,0 +1,42 @@
+[
+  {
+    "id": "all-day-comfort",
+    "name": "All Day Comfort",
+    "slug": "all-day-comfort"
+  },
+  {
+    "id": "the-abstract-journey",
+    "name": "The Abstract Journey",
+    "slug": "the-abstract-journey"
+  },
+  {
+    "id": "highlighted",
+    "name": "Highlighted",
+    "slug": "highlighted"
+  },
+  {
+    "id": "dark-romance",
+    "name": "Dark Romance",
+    "slug": "dark-romance"
+  },
+  {
+    "id": "cashmere-touch",
+    "name": "Cashmere Touch",
+    "slug": "cashmere-touch"
+  },
+  {
+    "id": "flos-jakarli",
+    "name": "Floş Jakarlı",
+    "slug": "flos-jakarli"
+  },
+  {
+    "id": "rami-essentials",
+    "name": "Rami Essentials",
+    "slug": "rami-essentials"
+  },
+  {
+    "id": "premium-rami-viskon",
+    "name": "Premium Rami Viskon",
+    "slug": "premium-rami-viskon"
+  }
+]

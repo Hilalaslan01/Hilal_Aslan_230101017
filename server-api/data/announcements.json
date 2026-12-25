@@ -1,0 +1,10 @@
+[
+  { "id": "ann-bambu", "label": "Bambu Şal", "targetRoute": "/kategori/bambu-sal" },
+  { "id": "ann-pamuk-vual", "label": "Pamuk Vual Şal", "targetRoute": "/kategori/pamuk-vual-sal" },
+  { "id": "ann-rami", "label": "Rami Şal", "targetRoute": "/kategori/rami-sal" },
+  { "id": "ann-abiy", "label": "Abiye Şal", "targetRoute": "/kategori/abiye-sal" },
+  { "id": "ann-penye", "label": "Penye Şal", "targetRoute": "/kategori/penye-sal" },
+  { "id": "ann-pamuklu-esarp", "label": "Pamuklu Eşarp", "targetRoute": "/kategori/pamuklu-esarp" },
+  { "id": "ann-burumcuk", "label": "Bürümcük Şal", "targetRoute": "/kategori/burumcuk-sal" },
+  { "id": "ann-desenli", "label": "Desenli Şal", "targetRoute": "/kategori/desenli-sallar" }
+]

@@ -1,0 +1,1 @@
+<template><section class="auth section"><h1>Fiyat Alarmı</h1><input type="email" placeholder="E-posta adresiniz"><input type="number" placeholder="Hedef fiyat"><button class="primary">FİYAT ALARMI OLUŞTUR</button></section></template>

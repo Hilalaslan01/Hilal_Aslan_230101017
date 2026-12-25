@@ -1,0 +1,3 @@
+<template>
+  <section class="auth section"><h1>Hesap Oluştur</h1><form><input placeholder="Ad"><input placeholder="Soyad"><input type="email" placeholder="E-posta"><input placeholder="Telefon (+90)"><input type="password" placeholder="Şifre"><label><input type="checkbox"> E-posta iletişim tercihi</label><label><input type="checkbox"> SMS tercihi</label><label><input type="checkbox"> Telefon tercihi</label><label><input type="checkbox"> Üyelik Sözleşmesi'ni kabul ediyorum</label><label><input type="checkbox"> KVKK Aydınlatma Metni'ni kabul ediyorum</label><button class="primary">HESAP OLUŞTUR</button></form></section>
+</template>
